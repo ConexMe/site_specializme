@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projetos & Cursos — Mulheres V8</title>
+    	<link rel="icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="img/IMG-20250519-WA0052-Photoroom (1) (1).png" type="image/x-png">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Inter:wght@400&display=swap" rel="stylesheet" />
+    <style>
+      /* === Core Palette (same as landing) === */
+      :root {
+        --v8-pink: #ed2f7c;
+        --v8-pink-dark: #d5206b;
+        --asphalt: #262626;
+        --engine-yellow: #ffce00;
+        --white: #ffffff;
+        --smoke: #f5f5f5;
+      }
+
+      /* === Reset & Base === */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--asphalt);
+        color: var(--white);
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 800;
+        line-height: 1.2;
+      }
+
+      /* === NAVBAR (reused) === */
+      .nav {
+        position: absolute;
+        top: 0;
+        width: 100%;
+        padding: 1.25rem 3rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 10;
+      }
+      .logo {
+        font-weight: 800;
+        font-size: 1.4rem;
+        letter-spacing: -0.03em;
+      }
+      .nav-links {
+        display: flex;
+        gap: 2rem;
+      }
+      .nav-links a {
+        color: var(--white);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: opacity 0.25s;
+      }
+      .nav-links a:hover {
+        opacity: 0.7;
+      }
+
+      /* === HERO SMALL === */
+      .hero-sm {
+        position: relative;
+        text-align: center;
+        padding: 8rem 2rem 6rem;
+        background: linear-gradient(135deg, var(--v8-pink) 0%, var(--v8-pink-dark) 100%);
+        overflow: hidden;
+      }
+      .hero-sm::before {
+        content: "V";
+        position: absolute;
+        left: -10%;
+        top: -30%;
+        font-family: "Poppins", sans-serif;
+        font-size: 50vw;
+        font-weight: 800;
+        color: rgba(255, 255, 255, 0.04);
+        z-index: 0;
+      }
+      .hero-sm h1 {
+        position: relative;
+        z-index: 1;
+        font-size: 3.5rem;
+        text-transform: uppercase;
+      }
+      .hero-sm p {
+        position: relative;
+        z-index: 1;
+        font-size: 1.25rem;
+        margin-top: 0.75rem;
+        max-width: 640px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      /* === PROJECTS GRID === */
+      .projects {
+        padding: 6rem 5% 4rem;
+        background: var(--smoke);
+        color: var(--asphalt);
+      }
+      .projects h2 {
+        text-align: center;
+        color: var(--asphalt);
+        font-size: 2.5rem;
+        margin-bottom: 3rem;
+      }
+      .grid {
+        display: grid;
+        gap: 2.5rem;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      }
+      .card {
+        background: var(--white);
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+        display: flex;
+        flex-direction: column;
+      }
+      .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+      .card-content {
+        padding: 1.75rem 1.5rem 2.5rem;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .card-content h3 {
+        font-size: 1.35rem;
+        color: var(--v8-pink);
+        margin-bottom: 0.75rem;
+      }
+      .card-content p {
+        flex: 1;
+        font-size: 0.95rem;
+        color: var(--asphalt);
+        margin-bottom: 1.5rem;
+      }
+      .btn-enroll {
+        align-self: flex-start;
+        background: var(--v8-pink);
+        color: var(--white);
+        padding: 0.75rem 1.5rem;
+        border-radius: 8px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background 0.25s;
+        font-size: 0.9rem;
+      }
+      .btn-enroll:hover {
+        background: var(--v8-pink-dark);
+      }
+
+      /* === FOOTER === */
+      footer {
+        background: var(--asphalt);
+        color: var(--white);
+        text-align: center;
+        padding: 3rem 1rem;
+        font-size: 0.9rem;
+      }
+      footer a {
+        color: var(--engine-yellow);
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Nav (duplicate structure for consistency) -->
+    <nav class="nav">
+      <div class="logo"></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="blog.html">Blog</a>
+        <a href="agenda.html">Agenda</a>
+      </div>
+    </nav>
+
+    <!-- Hero Small -->
+    <section class="hero-sm">
+      <h1>Projetos & Cursos</h1>
+      <p>Programas 100% pensados para mulheres no setor automotivo & gestão de oficinas.</p>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects" id="lista">
+      <h2>Nossos Programas</h2>
+      <div class="grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/39/13/82/3913825748563e1eeef21e6db7b3dfb4.jpg" alt="Mecânica Básica" />
+          <div class="card-content">
+            <h3>Mecânica Básica para Iniciantes</h3>
+            <p>
+              Aprenda os fundamentos da manutenção automotiva e ganhe confiança
+              para atuar em oficinas.
+            </p>
+            <a href="#" class="btn-enroll">Quero Me Inscrever</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/06/6d/d2/066dd25d8137e92e5e22537148ca1956.jpg" alt="Gestão de Oficina" />
+          <div class="card-content">
+            <h3>Gestão de Oficina para Líderes</h3>
+            <p>
+              Domine processos de atendimento, estoque e finanças para elevar a
+              eficiência da sua oficina.
+            </p>
+            <a href="#" class="btn-enroll">Quero Me Inscrever</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/f4/30/ed/f430ed070030e351e983384db218957a.jpg" alt="Administração de Negócios" />
+          <div class="card-content">
+            <h3>Administração de Negócios Automotivos</h3>
+            <p>
+              Estratégias de marketing, finanças e liderança aplicadas ao ramo
+              automotivo para impulsionar resultados.
+            </p>
+            <a href="#" class="btn-enroll">Quero Me Inscrever</a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/8f/b3/13/8fb3139d3b851da29076a090cc2e3755.jpg" alt="Eletricidade Automotiva" />
+          <div class="card-content">
+            <h3>Eletricidade Automotiva Avançada</h3>
+            <p>
+              Diagnóstico e reparo de sistemas elétricos modernos, com ênfase em
+              segurança e inovação.
+            </p>
+            <a href="#" class="btn-enroll">Quero Me Inscrever</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      &copy; 2025 Mulheres V8. Todos os direitos reservados. Feito com ❤️ para
+      acelerar talentos femininos.
+    </footer>
+  </body>
+</html>
